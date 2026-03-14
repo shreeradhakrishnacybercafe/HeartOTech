@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>HeartOTech</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f5f5f5;
+}
+
+/* HEADER */
+
+header{
+background:white;
+padding:15px 20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* LOGO */
+
+.logo{
+font-size:26px;
+font-weight:bold;
+}
+
+.heart{color:red;}
+.o{color:#555;}
+.tech{color:#0a66c2;}
+
+/* NAV */
+
+nav{
+display:flex;
+flex-wrap:wrap;
+}
+
+nav a{
+margin:10px;
+text-decoration:none;
+color:#333;
+font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+background:#0a66c2;
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h1{
+font-size:36px;
+margin-bottom:10px;
+}
+
+/* SEARCH */
+
+.search-box{
+margin-top:20px;
+}
+
+.search-box input{
+padding:12px;
+width:260px;
+max-width:80%;
+border:none;
+border-radius:5px;
+}
+
+.search-box button{
+padding:12px 18px;
+border:none;
+background:red;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* SERVICES */
+
+.services{
+padding:40px 20px;
+text-align:center;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+max-width:1000px;
+margin:auto;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card h3{
+color:#0a66c2;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+.hero h1{
+font-size:26px;
+}
+
+nav{
+justify-content:center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<span class="heart">Heart</span><span class="o">O</span><span class="tech">Tech</span>
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Learning</a>
+<a href="#">Software</a>
+<a href="#">Contact</a>
+
+</nav>
+
+</header>
+
+<div class="hero">
+
+<h1>Find The Best Tech Services</h1>
+
+<p>Technology, Learning and Online Services</p>
+
+<div class="search-box">
+
+<input type="text" placeholder="Search services...">
+
+<button>Search</button>
+
+</div>
+
+</div>
+
+<div class="services">
+
+<h2>Popular Services</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Website Development</h3>
+
+<p>Create modern websites for business and personal use.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Software Tools</h3>
+
+<p>Useful software and productivity tools.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Tech Learning</h3>
+
+<p>Learn coding, AI, web development and technology.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Online Services</h3>
+
+<p>Digital forms, ID cards, online utilities.</p>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+© HeartOTech  
+Technology With Heart ❤️  
+
+</footer>
+
+</body>
+</html>
